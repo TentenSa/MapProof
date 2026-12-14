@@ -22,8 +22,8 @@ These matter more than style.
 ## Workflow
 
 ```bash
-git clone https://github.com/<your-fork>/embedded-memory-layout-guide.git
-cd embedded-memory-layout-guide
+git clone https://github.com/<your-fork>/MapProof.git
+cd MapProof
 git checkout -b docs/short-description
 # edit, then
 git commit -m "Short imperative summary"

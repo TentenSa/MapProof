@@ -4,6 +4,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). Version
 
 ## [0.2.0] Unreleased
 
+### Changed
+
+- Renamed from Embedded Memory Layout Guide to MapProof
+
 ### Added
 
 - `tools/check_layout.py`: compares declared sizes in a TOML file against a GNU ld map. Reports size mismatches, missing sections, overlaps, sections past region end, and region usage over a threshold
