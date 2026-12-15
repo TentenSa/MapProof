@@ -67,6 +67,8 @@ All hardware numbers in this repository are illustrative. Take real values from 
 
 No vendor documentation, no vendor configuration files, and no data from any employer or customer project. Examples are synthetic. Please keep contributions the same way. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+Every hardware or toolchain fact cites a public document listed in [references/](references/). A lesson that cannot be backed by a public source is not published here.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
