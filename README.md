@@ -2,7 +2,7 @@
 
 The linker map file is the proof. MapProof is an evidence-based method for designing, checking, and debugging memory layouts on multi-core embedded targets, with a focus on AUTOSAR Classic projects on Infineon AURIX (TriCore) devices.
 
-Status: early. Documentation, one synthetic example, and a small map file checker. See [CHANGELOG.md](CHANGELOG.md) for what exists and what is planned.
+Status: early. Documentation, three synthetic examples (baseline, device migration, boot failure), a small map file checker, and CI that runs the checker on every example. See [CHANGELOG.md](CHANGELOG.md) for what exists and what is planned.
 
 ## The problem
 
