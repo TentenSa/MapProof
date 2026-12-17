@@ -50,8 +50,10 @@ Limits: it reads output section addresses and sizes (run addresses), not load ad
 1. [docs/QUICK_START.md](docs/QUICK_START.md), five minutes
 2. [docs/USER_GUIDE.md](docs/USER_GUIDE.md), each mode in detail
 3. [examples/dualcore-baseline](examples/dualcore-baseline), a synthetic project with a linker script, map excerpts, and the checker run on them
-4. [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md), common GNU ld messages and boot failure patterns
-5. [docs/GLOSSARY.md](docs/GLOSSARY.md)
+4. [examples/migration-device-upgrade](examples/migration-device-upgrade), Mode 3: finding stale values after a device change
+5. [examples/boot-failure-csa-depletion](examples/boot-failure-csa-depletion), Mode 2: a boot trap that only runtime evidence explains
+6. [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md), common GNU ld messages and boot failure patterns
+7. [docs/GLOSSARY.md](docs/GLOSSARY.md)
 
 ## Scope
 
